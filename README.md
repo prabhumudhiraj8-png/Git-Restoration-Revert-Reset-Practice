@@ -1,1 +1,4 @@
-gitA hands-on Git and Python project demonstrating essential version control operations, including git restore, git restore --staged, git revert, git reset --hard, and remote repository management. Features a simple Python calculator and practical exercises covering unstaged changes, staging, commit history, reverting changes, resetting branches, an
+
+Git Restoration, Revert and Reset Practice
+
+Practiced essential Git version control operations, including git restore, git restore --staged, git revert, and git reset --hard. Created and modified Python files, managed commits, reverted unwanted changes, restored earlier repository states, and configured and verified remote repositories using git remote and git push.
